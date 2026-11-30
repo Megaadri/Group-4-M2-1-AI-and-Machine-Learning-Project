@@ -1,0 +1,16 @@
+run_id,episode,end_reason,steps_taken,num_players_start,num_players_remaining,num_dragons
+d5be2c,1,baddie_touched_block,84,3,3,1
+eb1de5,1,baddie_touched_block,90,3,3,1
+cd002e,1,baddie_touched_block,94,3,3,1
+a89e36,1,baddie_touched_block,96,3,3,1
+43ffbd,1,baddie_touched_block,97,3,3,1
+e07b75,1,baddie_touched_block,149,3,3,1
+5c0db3,1,baddie_touched_block,201,3,3,1
+c077c8,1,baddie_touched_block,207,3,3,1
+db1998,1,baddie_touched_block,210,3,3,1
+43ffbd,2,baddie_touched_block,114,3,3,1
+a89e36,2,baddie_touched_block,132,3,3,1
+43ffbd,3,baddie_touched_block,169,3,3,1
+5c0db3,2,baddie_touched_block,194,3,3,1
+db1998,2,baddie_touched_block,218,3,3,1
+9d8bb2,1,baddie_touched_block,472,3,3,1
