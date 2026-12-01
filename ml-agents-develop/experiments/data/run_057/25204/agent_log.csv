@@ -1,0 +1,76 @@
+run_id,episode,agent_name,policy_label,start_distance_to_door,start_distance_to_dragon,steps_to_key_pickup,got_key,unlocked_door,death_cause,min_distance_to_dragon,steps_near_dragon,min_distance_to_key,min_distance_to_door
+f70012,1,DungeonEscapeAgent,unset,-1.00,10.06,-1,False,False,none,10.05,0,-1,-1
+f70012,1,DungeonEscapeAgent (1),unset,-1.00,11.72,-1,False,False,none,11.31,0,-1,-1
+f70012,1,DungeonEscapeAgent (2),unset,-1.00,3.45,-1,False,False,none,3.27,17,-1,-1
+8c2142,1,DungeonEscapeAgent,unset,-1.00,10.02,-1,False,False,none,6.77,0,-1,-1
+8c2142,1,DungeonEscapeAgent (1),unset,-1.00,10.02,-1,False,False,none,10.02,0,-1,-1
+8c2142,1,DungeonEscapeAgent (2),unset,-1.00,12.21,-1,False,False,none,12.10,0,-1,-1
+603016,1,DungeonEscapeAgent,unset,-1.00,10.76,-1,False,False,none,10.10,0,-1,-1
+603016,1,DungeonEscapeAgent (1),unset,-1.00,11.80,-1,False,False,none,11.80,0,-1,-1
+603016,1,DungeonEscapeAgent (2),unset,-1.00,11.67,-1,False,False,none,11.27,0,-1,-1
+dccc5c,1,DungeonEscapeAgent,unset,-1.00,12.04,-1,False,False,none,8.19,0,-1,-1
+dccc5c,1,DungeonEscapeAgent (1),unset,-1.00,12.26,-1,False,False,none,9.70,0,-1,-1
+dccc5c,1,DungeonEscapeAgent (2),unset,-1.00,13.55,-1,False,False,none,13.55,0,-1,-1
+f70012,2,DungeonEscapeAgent,unset,-1.00,10.13,-1,False,False,none,9.88,0,-1,-1
+f70012,2,DungeonEscapeAgent (1),unset,-1.00,8.84,-1,False,False,none,8.14,0,-1,-1
+f70012,2,DungeonEscapeAgent (2),unset,-1.00,10.38,-1,False,False,none,10.38,0,-1,-1
+a4b7c6,1,DungeonEscapeAgent,unset,-1.00,13.59,-1,False,False,none,1.84,46,-1,-1
+a4b7c6,1,DungeonEscapeAgent (1),unset,-1.00,10.57,-1,False,False,none,7.35,0,-1,-1
+a4b7c6,1,DungeonEscapeAgent (2),unset,-1.00,13.13,-1,False,False,none,4.58,9,-1,-1
+b4445a,1,DungeonEscapeAgent,unset,-1.00,13.10,-1,False,False,none,11.01,0,-1,-1
+b4445a,1,DungeonEscapeAgent (1),unset,-1.00,13.07,-1,False,False,none,10.59,0,-1,-1
+b4445a,1,DungeonEscapeAgent (2),unset,-1.00,12.85,-1,False,False,none,2.35,30,-1,-1
+603016,2,DungeonEscapeAgent,unset,-1.00,7.91,-1,False,False,none,7.61,0,-1,-1
+603016,2,DungeonEscapeAgent (1),unset,-1.00,8.92,-1,False,False,none,8.92,0,-1,-1
+603016,2,DungeonEscapeAgent (2),unset,-1.00,8.16,-1,False,False,none,8.16,0,-1,-1
+02a317,1,DungeonEscapeAgent,unset,-1.00,10.74,-1,False,False,none,10.46,0,-1,-1
+02a317,1,DungeonEscapeAgent (1),unset,-1.00,13.96,-1,False,False,none,6.66,0,-1,-1
+02a317,1,DungeonEscapeAgent (2),unset,-1.00,13.24,-1,False,False,none,10.77,0,-1,-1
+f70012,3,DungeonEscapeAgent,unset,-1.00,4.94,-1,False,False,none,4.86,6,-1,-1
+f70012,3,DungeonEscapeAgent (1),unset,-1.00,10.60,-1,False,False,none,6.83,0,-1,-1
+f70012,3,DungeonEscapeAgent (2),unset,-1.00,11.92,-1,False,False,none,11.84,0,-1,-1
+dfac84,1,DungeonEscapeAgent,unset,-1.00,10.39,-1,False,False,none,2.59,36,-1,-1
+dfac84,1,DungeonEscapeAgent (1),unset,-1.00,12.94,-1,False,False,none,12.94,0,-1,-1
+dfac84,1,DungeonEscapeAgent (2),unset,-1.00,13.62,-1,False,False,none,10.49,0,-1,-1
+a4b7c6,2,DungeonEscapeAgent,unset,-1.00,8.62,-1,False,False,none,8.45,0,-1,-1
+a4b7c6,2,DungeonEscapeAgent (1),unset,-1.00,8.82,-1,False,False,none,8.82,0,-1,-1
+a4b7c6,2,DungeonEscapeAgent (2),unset,-1.00,9.02,-1,False,False,none,8.34,0,-1,-1
+c56b91,1,DungeonEscapeAgent,unset,-1.00,3.65,-1,False,False,none,2.39,84,-1,-1
+c56b91,1,DungeonEscapeAgent (1),unset,-1.00,9.88,-1,False,False,none,2.43,71,-1,-1
+c56b91,1,DungeonEscapeAgent (2),unset,-1.00,12.49,-1,False,False,none,4.64,8,-1,-1
+02a317,2,DungeonEscapeAgent,unset,-1.00,4.48,-1,False,False,none,3.89,43,-1,-1
+02a317,2,DungeonEscapeAgent (1),unset,-1.00,9.02,-1,False,False,none,6.93,0,-1,-1
+02a317,2,DungeonEscapeAgent (2),unset,-1.00,8.28,-1,False,False,none,3.39,24,-1,-1
+c56b91,2,DungeonEscapeAgent,unset,-1.00,10.24,-1,False,False,none,10.19,0,-1,-1
+c56b91,2,DungeonEscapeAgent (1),unset,-1.00,8.80,-1,False,False,none,8.11,0,-1,-1
+c56b91,2,DungeonEscapeAgent (2),unset,-1.00,12.86,-1,False,False,none,6.97,0,-1,-1
+dfac84,2,DungeonEscapeAgent,unset,-1.00,10.27,-1,False,False,none,4.55,16,-1,-1
+dfac84,2,DungeonEscapeAgent (1),unset,-1.00,9.05,-1,False,False,none,2.98,50,-1,-1
+dfac84,2,DungeonEscapeAgent (2),unset,-1.00,7.92,-1,False,False,none,5.36,0,-1,-1
+f70012,4,DungeonEscapeAgent,unset,-1.00,9.37,-1,False,False,none,8.53,0,-1,-1
+f70012,4,DungeonEscapeAgent (1),unset,-1.00,5.84,-1,False,False,none,2.63,94,-1,-1
+f70012,4,DungeonEscapeAgent (2),unset,-1.00,7.60,-1,False,False,none,3.57,62,-1,-1
+ee2d19,1,DungeonEscapeAgent,unset,-1.00,13.36,-1,False,False,hazard,3.74,55,-1,-1
+ee2d19,1,DungeonEscapeAgent (1),unset,-1.00,13.94,-1,False,False,none,6.07,0,-1,-1
+ee2d19,1,DungeonEscapeAgent (2),unset,-1.00,11.50,-1,False,False,none,2.08,78,-1,-1
+02a317,3,DungeonEscapeAgent,unset,-1.00,7.41,-1,False,False,none,7.38,0,-1,-1
+02a317,3,DungeonEscapeAgent (1),unset,-1.00,10.55,-1,False,False,none,10.52,0,-1,-1
+02a317,3,DungeonEscapeAgent (2),unset,-1.00,12.53,-1,False,False,none,12.50,0,-1,-1
+f70012,5,DungeonEscapeAgent,unset,-1.00,8.58,-1,False,False,none,8.54,0,-1,-1
+f70012,5,DungeonEscapeAgent (1),unset,-1.00,9.74,-1,False,False,none,4.79,6,-1,-1
+f70012,5,DungeonEscapeAgent (2),unset,-1.00,7.90,-1,False,False,none,6.55,0,-1,-1
+02a317,4,DungeonEscapeAgent,unset,-1.00,7.68,-1,False,False,none,7.63,0,-1,-1
+02a317,4,DungeonEscapeAgent (1),unset,-1.00,10.17,-1,False,False,none,4.91,6,-1,-1
+02a317,4,DungeonEscapeAgent (2),unset,-1.00,3.12,-1,False,False,none,1.64,111,-1,-1
+ee2d19,2,DungeonEscapeAgent,unset,-1.00,8.03,-1,False,False,none,7.98,0,-1,-1
+ee2d19,2,DungeonEscapeAgent (1),unset,-1.00,9.51,-1,False,False,none,8.70,0,-1,-1
+ee2d19,2,DungeonEscapeAgent (2),unset,-1.00,9.17,-1,False,False,none,7.97,0,-1,-1
+02a317,5,DungeonEscapeAgent,unset,-1.00,9.08,-1,False,False,none,7.64,0,-1,-1
+02a317,5,DungeonEscapeAgent (1),unset,-1.00,7.26,-1,False,False,none,7.19,0,-1,-1
+02a317,5,DungeonEscapeAgent (2),unset,-1.00,3.04,-1,False,False,none,2.97,43,-1,-1
+f70012,6,DungeonEscapeAgent,unset,-1.00,8.51,-1,False,False,none,8.38,0,-1,-1
+f70012,6,DungeonEscapeAgent (1),unset,-1.00,14.18,-1,False,False,none,7.37,0,-1,-1
+f70012,6,DungeonEscapeAgent (2),unset,-1.00,13.69,-1,False,False,none,9.03,0,-1,-1
+ee2d19,3,DungeonEscapeAgent,unset,-1.00,8.00,-1,False,False,none,7.90,0,-1,-1
+ee2d19,3,DungeonEscapeAgent (1),unset,-1.00,9.42,-1,False,False,none,6.98,0,-1,-1
+ee2d19,3,DungeonEscapeAgent (2),unset,-1.00,4.05,-1,False,False,none,3.95,10,-1,-1
