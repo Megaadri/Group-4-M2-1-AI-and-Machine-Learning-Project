@@ -1,0 +1,2 @@
+segment 1: started 2026-11-30 11:55:41, 4 envs, 4422 episodes, pids ['14136', '31000', '16992', '15496']
+segment 2: started 2026-11-30 13:28:10, 4 envs, 12575 episodes, pids ['29620', '15524', '13384', '3532']
