@@ -44,10 +44,10 @@ behaviors:
     self_play: null
     behavioral_cloning: null
 env_settings:
-  env_path: C:\Users\Odyssey\Desktop\UnityBuildsAll\DungeonEscapeFixV1\ml-agents.exe
+  env_path: /Users/mariamibrahim/Desktop/Group-4-M2-1-AI-and-Machine-Learning-Project/ml-agents-develop/Project/projectBuild.app
   env_args: null
   base_port: 5005
-  num_envs: 4
+  num_envs: 5
   num_areas: 1
   timeout_wait: 60
   seed: 1
@@ -58,10 +58,10 @@ engine_settings:
   width: 84
   height: 84
   quality_level: 5
-  time_scale: 20
+  time_scale: 20.0
   target_frame_rate: -1
   capture_frame_rate: 60
-  no_graphics: true
+  no_graphics: false
   no_graphics_monitor: false
 environment_parameters: null
 checkpoint_settings:
@@ -69,10 +69,10 @@ checkpoint_settings:
   initialize_from: null
   load_model: false
   resume: false
-  force: false
+  force: true
   train_model: false
   inference: false
-  results_dir: results_fixed
+  results_dir: results
 torch_settings:
-  device: cuda
+  device: null
 debug: false

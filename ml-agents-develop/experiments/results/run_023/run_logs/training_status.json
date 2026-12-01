@@ -1,0 +1,65 @@
+{
+    "DungeonEscape": {
+        "checkpoints": [
+            {
+                "steps": 1499959,
+                "file_path": "results/run_023/DungeonEscape/DungeonEscape-1499959.onnx",
+                "reward": 0.0,
+                "creation_time": 1796135640.5027058,
+                "auxillary_file_paths": [
+                    "results/run_023/DungeonEscape/DungeonEscape-1499959.pt"
+                ]
+            },
+            {
+                "steps": 1999964,
+                "file_path": "results/run_023/DungeonEscape/DungeonEscape-1999964.onnx",
+                "reward": null,
+                "creation_time": 1796135982.0296378,
+                "auxillary_file_paths": [
+                    "results/run_023/DungeonEscape/DungeonEscape-1999964.pt"
+                ]
+            },
+            {
+                "steps": 2499943,
+                "file_path": "results/run_023/DungeonEscape/DungeonEscape-2499943.onnx",
+                "reward": null,
+                "creation_time": 1796136314.321296,
+                "auxillary_file_paths": [
+                    "results/run_023/DungeonEscape/DungeonEscape-2499943.pt"
+                ]
+            },
+            {
+                "steps": 2999979,
+                "file_path": "results/run_023/DungeonEscape/DungeonEscape-2999979.onnx",
+                "reward": null,
+                "creation_time": 1796136641.818336,
+                "auxillary_file_paths": [
+                    "results/run_023/DungeonEscape/DungeonEscape-2999979.pt"
+                ]
+            },
+            {
+                "steps": 3000171,
+                "file_path": "results/run_023/DungeonEscape/DungeonEscape-3000171.onnx",
+                "reward": null,
+                "creation_time": 1796136641.8874319,
+                "auxillary_file_paths": [
+                    "results/run_023/DungeonEscape/DungeonEscape-3000171.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3000171,
+            "file_path": "results/run_023/DungeonEscape.onnx",
+            "reward": null,
+            "creation_time": 1796136641.8874319,
+            "auxillary_file_paths": [
+                "results/run_023/DungeonEscape/DungeonEscape-3000171.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0"
+    }
+}

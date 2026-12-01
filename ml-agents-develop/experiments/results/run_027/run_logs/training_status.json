@@ -2,64 +2,64 @@
     "DungeonEscape": {
         "checkpoints": [
             {
-                "steps": 1499981,
-                "file_path": "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-1499981.onnx",
+                "steps": 1499948,
+                "file_path": "results/run_027/DungeonEscape/DungeonEscape-1499948.onnx",
                 "reward": 0.0,
-                "creation_time": 1795985611.5474777,
+                "creation_time": 1796146616.6047082,
                 "auxillary_file_paths": [
-                    "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-1499981.pt"
+                    "results/run_027/DungeonEscape/DungeonEscape-1499948.pt"
                 ]
             },
             {
-                "steps": 1999999,
-                "file_path": "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-1999999.onnx",
+                "steps": 1999992,
+                "file_path": "results/run_027/DungeonEscape/DungeonEscape-1999992.onnx",
                 "reward": 0.0,
-                "creation_time": 1795986114.9618762,
+                "creation_time": 1796146968.350694,
                 "auxillary_file_paths": [
-                    "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-1999999.pt"
+                    "results/run_027/DungeonEscape/DungeonEscape-1999992.pt"
                 ]
             },
             {
-                "steps": 2499998,
-                "file_path": "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-2499998.onnx",
+                "steps": 2499962,
+                "file_path": "results/run_027/DungeonEscape/DungeonEscape-2499962.onnx",
                 "reward": 0.0,
-                "creation_time": 1795986617.2691896,
+                "creation_time": 1796147320.0320058,
                 "auxillary_file_paths": [
-                    "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-2499998.pt"
+                    "results/run_027/DungeonEscape/DungeonEscape-2499962.pt"
                 ]
             },
             {
-                "steps": 2999944,
-                "file_path": "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-2999944.onnx",
+                "steps": 2999967,
+                "file_path": "results/run_027/DungeonEscape/DungeonEscape-2999967.onnx",
                 "reward": 0.0,
-                "creation_time": 1795987116.0238433,
+                "creation_time": 1796147679.107585,
                 "auxillary_file_paths": [
-                    "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-2999944.pt"
+                    "results/run_027/DungeonEscape/DungeonEscape-2999967.pt"
                 ]
             },
             {
-                "steps": 3000136,
-                "file_path": "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-3000136.onnx",
+                "steps": 3000031,
+                "file_path": "results/run_027/DungeonEscape/DungeonEscape-3000031.onnx",
                 "reward": 0.0,
-                "creation_time": 1795987116.1636183,
+                "creation_time": 1796147679.14934,
                 "auxillary_file_paths": [
-                    "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-3000136.pt"
+                    "results/run_027/DungeonEscape/DungeonEscape-3000031.pt"
                 ]
             }
         ],
         "final_checkpoint": {
-            "steps": 3000136,
-            "file_path": "results_fixed\\run_027\\DungeonEscape.onnx",
+            "steps": 3000031,
+            "file_path": "results/run_027/DungeonEscape.onnx",
             "reward": 0.0,
-            "creation_time": 1795987116.1636183,
+            "creation_time": 1796147679.14934,
             "auxillary_file_paths": [
-                "results_fixed\\run_027\\DungeonEscape\\DungeonEscape-3000136.pt"
+                "results/run_027/DungeonEscape/DungeonEscape-3000031.pt"
             ]
         }
     },
     "metadata": {
         "stats_format_version": "0.3.0",
         "mlagents_version": "1.1.0",
-        "torch_version": "2.8.0+cu128"
+        "torch_version": "2.8.0"
     }
 }

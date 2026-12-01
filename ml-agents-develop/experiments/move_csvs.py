@@ -2,7 +2,7 @@ import shutil
 import sys
 from pathlib import Path
 
-LOG_DIR = Path("../Project/EpisodeLogs")
+LOG_DIR = Path("../Project/projectBuild.app/EpisodeLogs")
 
 def archive_run(run_id):
     config_path = Path("configs") / (run_id + ".yaml")
