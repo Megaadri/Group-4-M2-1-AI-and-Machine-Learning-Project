@@ -8,7 +8,7 @@ import sys
 
 EARLY_END = 1/3
 FINAL_START = 5/6
-THRESHOLD = 0.8 # for now , change later on 
+THRESHOLD = 0.624231 # for now , change later on 
 
 def read_settings(folder):
     path = folder / "configuration.yaml"
@@ -36,10 +36,26 @@ def read_settings(folder):
 
     return settings
 
-def summarize_runs(folder):
-    episode = pd.read_csv(folder/ "episode_log.csv")
-    agent = pd.read_csv(folder / "agent_log.csv")
 
+# this method is to account for the fact we didnt have num envs accounted for in the first batch of runs so some of the data there is mixed up
+def read_clean(path):
+    df = pd.read_csv(path)
+    df["episode"] = pd.to_numeric(df["episode"], errors="coerce")
+    before = len(df)
+    df = df.dropna(subset=["episode"])
+    if len(df) < before:
+        print(path, "dropped", before - len(df), "broken rows")
+    df["episode"] = df["episode"].astype(int)
+    return df
+
+def read_logs(folder, name):
+    files = sorted(folder.rglob(name))
+    return pd.concat([read_clean(f) for f in files])
+# concat is to put the tables together into one for each  
+
+def summarize_runs(folder):
+    episode = read_logs(folder, "episode_log.csv")
+    agent = read_logs(folder, "agent_log.csv")
     episode["success"] = (episode["end_reason"] == "door_unlocked").astype(int)
 
     dragon_deaths = agent[agent["death_cause"]=="dragon"].groupby(["run_id", "episode"]).size()
@@ -83,7 +99,7 @@ def summarize_runs(folder):
 def build_table():
     rows = []
     for folder in sorted(Path("data").iterdir()):
-        if folder.is_dir() and (folder / "episode_log.csv").exists():
+        if folder.is_dir() and any(folder.rglob("episode_log.csv")):
             rows.append(summarize_runs(folder))
 
     table = pd.DataFrame(rows)
