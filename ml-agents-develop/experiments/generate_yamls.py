@@ -12,7 +12,7 @@ BETAS = [1e-3, 3e-3, 1e-2, 3e-2, 1e-1]
 BATCH_SIZES = [128, 256, 512, 1024, 2048]
 BUFFER_MULTIPLE = 10
 
-SEEDS = [1]
+SEEDS = [1, 2, 3]
 
 HYPERPARAMETERS = ["batch_size", "buffer_size", "learning_rate", "beta", "epsilon", "num_epoch"]
 COLS = ["seed", "max_steps", "batch_size", "buffer_size", "learning_rate", "beta", "epsilon", "lambd", "num_epoch", "time_horizon"]
@@ -54,9 +54,9 @@ def signature(settings):
 
 
 
-def load_yamls():
+def load_yamls(configs_dir="configs"):
     runs = []
-    for path in sorted(Path("configs").glob("*.yaml")):
+    for path in sorted(Path(configs_dir).glob("*.yaml")):
         with open(path) as file:
             runs.append((path.stem, read_settings(yaml.safe_load(file))))
     return runs
@@ -75,12 +75,13 @@ def grid_settings():
     random.Random(1).shuffle(grid)
     return grid
 
-def build_table():
-    runs = load_yamls()
+def build_table(configs_dir="configs", output_csv="yamls_table.csv"):
+    runs = load_yamls(configs_dir)
 
     old = {}
-    if Path("yamls_table.csv").exists():
-        with open("yamls_table.csv", newline ="") as file:
+    output_path = Path(output_csv)
+    if output_path.exists():
+        with open(output_path, newline ="") as file:
             for row in csv.DictReader(file):
                 old[row["id"]] = (row.get("assigned_to", ""), row.get("status", ""))
 
@@ -92,13 +93,13 @@ def build_table():
         seen.append(key)
 
 
-    with open("yamls_table.csv", "w", newline="") as file:
+    with open(output_path, "w", newline="") as file:
         writer = csv.writer(file)
         writer.writerow(["id", "assigned_to", "status"] + COLS)
         for run_id, settings in runs:
             person,status = old.get(run_id, ("",""))
             writer.writerow([run_id, person, status] + [settings[c] for c in COLS])
-    print("wrote", len(runs), "runs to:", "yamls_table.csv")
+    print("wrote", len(runs), "runs to:", output_csv)
 
 
 def add_runs(base_path, n_new):
