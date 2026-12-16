@@ -9,24 +9,27 @@ def archive_run(run_id):
     run_folder = Path("data") / run_id
 
     if not config_path.exists():
-        raise SystemExit("no yaml file for run")
+        raise RuntimeError("no yaml file for run")
     if run_folder.exists():
-        raise SystemExit("run folder already exists")
+        raise RuntimeError("run folder already exists")
 
-    csv_files = list(LOG_DIR.glob("*.csv"))
-    if len(csv_files) == 0:
-        raise SystemExit("no csv files ")
+    pid_dirs = [p for p in LOG_DIR.iterdir() if p.is_dir()]
+    if len(pid_dirs) == 0:
+        raise RuntimeError("no log folders")
 
     run_folder.mkdir(parents=True)
-    for path in csv_files:
+    for path in pid_dirs:
         shutil.move(str(path), str(run_folder/path.name))
     shutil.copy(str(config_path), str(run_folder/ "configuration.yaml"))
-    print("moved")
+    print(f"moved {len(pid_dirs)} files")
 
 
 def main():
     if len(sys.argv) == 2:
-        archive_run(sys.argv[1])
+        try:
+            archive_run(sys.argv[1])
+        except RuntimeError as error:
+            raise SystemExit(str(error))
 
     else :
         print("nope")
