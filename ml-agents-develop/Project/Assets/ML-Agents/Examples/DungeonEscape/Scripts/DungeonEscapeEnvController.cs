@@ -321,7 +321,7 @@ public class DungeonEscapeEnvController : MonoBehaviour
  
         runID = Guid.NewGuid().ToString("N").Substring(0, 6);
  
-        string logDir = Path.Combine(Application.dataPath, "../EpisodeLogs");
+        string logDir = Path.Combine(Application.dataPath, "../EpisodeLogs", System.Diagnostics.Process.GetCurrentProcess().Id.ToString());
         Directory.CreateDirectory(logDir);
  
         episodeLogPath = Path.Combine(logDir, "episode_log.csv");
