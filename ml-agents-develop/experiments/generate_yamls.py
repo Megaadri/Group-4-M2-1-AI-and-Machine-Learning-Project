@@ -3,6 +3,7 @@ from pathlib import Path
 import random
 import csv
 import re 
+import math
 import yaml
 import sys
 
@@ -61,19 +62,22 @@ def load_yamls(configs_dir="configs"):
             runs.append((path.stem, read_settings(yaml.safe_load(file))))
     return runs
 
-def grid_settings():
-    grid = []
-    for lr in LEARNING_RATES: 
-        for beta in BETAS:
-            for bs in BATCH_SIZES:
-                grid.append({
-                    "learning_rate": lr, 
-                    "beta": beta,
-                    "batch_size": bs, 
-                    "buffer_size": bs*BUFFER_MULTIPLE
-                })
-    random.Random(1).shuffle(grid)
-    return grid
+def log_uniform(rng, low,high):
+    value = 10 ** rng.uniform(math.log10(low), math.log10(high))
+    return float(f"{value:.4g}")
+
+def random_settings():
+    rng = random.Random(1)
+    samples = []
+    for _ in range(1000): 
+        bs = rng.choice(BATCH_SIZES)
+        samples.append({
+            "learning_rate": log_uniform(rng, min(LEARNING_RATES), max(LEARNING_RATES)),
+            "beta": log_uniform(rng, min(BETAS), max(BETAS)),
+            "batch_size": bs,
+            "buffer_size": bs*BUFFER_MULTIPLE
+        })
+    return samples
 
 def build_table(configs_dir="configs", output_csv="yamls_table.csv"):
     runs = load_yamls(configs_dir)
@@ -120,7 +124,7 @@ def add_runs(base_path, n_new):
     last_number = max(numbers, default=0)
 
     new_runs = []
-    for combo in grid_settings():
+    for combo in random_settings():
         if len(new_runs) >= n_new:
             break
         for seed in SEEDS:
