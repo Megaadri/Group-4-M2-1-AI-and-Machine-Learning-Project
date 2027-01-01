@@ -1,0 +1,356 @@
+{
+    "name": "root",
+    "gauges": {
+        "DungeonEscape.Policy.Entropy.mean": {
+            "value": 0.1623564064502716,
+            "min": 0.0541468970477581,
+            "max": 1.853164553642273,
+            "count": 50
+        },
+        "DungeonEscape.Policy.Entropy.sum": {
+            "value": 9746.7421875,
+            "min": 3254.390869140625,
+            "max": 112014.53125,
+            "count": 50
+        },
+        "DungeonEscape.Environment.EpisodeLength.mean": {
+            "value": 66.86136363636363,
+            "min": 62.746315789473684,
+            "max": 338.4864864864865,
+            "count": 50
+        },
+        "DungeonEscape.Environment.EpisodeLength.sum": {
+            "value": 58838.0,
+            "min": 44759.0,
+            "max": 80331.0,
+            "count": 50
+        },
+        "DungeonEscape.Step.mean": {
+            "value": 2999999.0,
+            "min": 59945.0,
+            "max": 2999999.0,
+            "count": 50
+        },
+        "DungeonEscape.Step.sum": {
+            "value": 2999999.0,
+            "min": 59945.0,
+            "max": 2999999.0,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicBaselineEstimate.mean": {
+            "value": 0.485767126083374,
+            "min": 0.02600254863500595,
+            "max": 0.506546139717102,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicBaselineEstimate.sum": {
+            "value": 717.47802734375,
+            "min": 28.94083595275879,
+            "max": 763.3650512695312,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicValueEstimate.mean": {
+            "value": 0.4860667884349823,
+            "min": 0.026395881548523903,
+            "max": 0.5078812837600708,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicValueEstimate.sum": {
+            "value": 717.920654296875,
+            "min": 29.378616333007812,
+            "max": 765.3771362304688,
+            "count": 50
+        },
+        "DungeonEscape.Environment.CumulativeReward.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "DungeonEscape.Environment.CumulativeReward.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicReward.mean": {
+            "value": 0.5142531356898518,
+            "min": 0.030136986301369864,
+            "max": 0.5429553264604811,
+            "count": 50
+        },
+        "DungeonEscape.Policy.ExtrinsicReward.sum": {
+            "value": 451.0,
+            "min": 17.0,
+            "max": 472.0,
+            "count": 50
+        },
+        "DungeonEscape.Environment.GroupCumulativeReward.mean": {
+            "value": 0.7080062794348508,
+            "min": 0.044444444444444446,
+            "max": 0.7470449172576832,
+            "count": 50
+        },
+        "DungeonEscape.Environment.GroupCumulativeReward.sum": {
+            "value": 451.0,
+            "min": 17.0,
+            "max": 472.0,
+            "count": 50
+        },
+        "DungeonEscape.Losses.PolicyLoss.mean": {
+            "value": 0.047355050624996106,
+            "min": 0.044687643735387333,
+            "max": 0.050495328474452435,
+            "count": 50
+        },
+        "DungeonEscape.Losses.PolicyLoss.sum": {
+            "value": 1.0891661643749104,
+            "min": 0.9831281621785213,
+            "max": 1.190210315507526,
+            "count": 50
+        },
+        "DungeonEscape.Losses.ValueLoss.mean": {
+            "value": 0.010283314306423933,
+            "min": 0.0018194936065218355,
+            "max": 0.011773536010793803,
+            "count": 50
+        },
+        "DungeonEscape.Losses.ValueLoss.sum": {
+            "value": 0.23651622904775046,
+            "min": 0.04002885934348038,
+            "max": 0.27079132824825747,
+            "count": 50
+        },
+        "DungeonEscape.Losses.BaselineLoss.mean": {
+            "value": 0.010367044954277253,
+            "min": 0.0018988682783628974,
+            "max": 0.011939022331701023,
+            "count": 50
+        },
+        "DungeonEscape.Losses.BaselineLoss.sum": {
+            "value": 0.23844203394837682,
+            "min": 0.04177510212398374,
+            "max": 0.27459751362912355,
+            "count": 50
+        },
+        "DungeonEscape.Policy.LearningRate.mean": {
+            "value": 0.0003,
+            "min": 0.0003,
+            "max": 0.0003,
+            "count": 50
+        },
+        "DungeonEscape.Policy.LearningRate.sum": {
+            "value": 0.006899999999999999,
+            "min": 0.006599999999999999,
+            "max": 0.0072,
+            "count": 50
+        },
+        "DungeonEscape.Policy.Epsilon.mean": {
+            "value": 0.2000000000000001,
+            "min": 0.20000000000000007,
+            "max": 0.2000000000000001,
+            "count": 50
+        },
+        "DungeonEscape.Policy.Epsilon.sum": {
+            "value": 4.600000000000002,
+            "min": 4.400000000000002,
+            "max": 4.800000000000002,
+            "count": 50
+        },
+        "DungeonEscape.Policy.Beta.mean": {
+            "value": 0.0010000000000000005,
+            "min": 0.0010000000000000002,
+            "max": 0.0010000000000000005,
+            "count": 50
+        },
+        "DungeonEscape.Policy.Beta.sum": {
+            "value": 0.02300000000000001,
+            "min": 0.02200000000000001,
+            "max": 0.024000000000000007,
+            "count": 50
+        },
+        "DungeonEscape.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 50
+        },
+        "DungeonEscape.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 50
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1798670928",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "\\\\?\\C:\\Users\\User\\mlagents-venv\\Scripts\\mlagents-learn configs\\run_345.yaml --run-id=run_345 --timeout-wait 300",
+        "mlagents_version": "1.1.0.dev0",
+        "mlagents_envs_version": "1.1.0.dev0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1798678155"
+    },
+    "total": 7227.229525999981,
+    "count": 1,
+    "self": 0.03489259991329163,
+    "children": {
+        "run_training.setup": {
+            "total": 0.28849649999756366,
+            "count": 1,
+            "self": 0.28849649999756366
+        },
+        "TrainerController.start_learning": {
+            "total": 7226.90613690007,
+            "count": 1,
+            "self": 4.587738895555958,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 41.86993170005735,
+                    "count": 1,
+                    "self": 41.86993170005735
+                },
+                "TrainerController.advance": {
+                    "total": 7180.347063104389,
+                    "count": 140244,
+                    "self": 4.941967993974686,
+                    "children": {
+                        "env_step": {
+                            "total": 2875.7074257937493,
+                            "count": 140244,
+                            "self": 2531.0493766337167,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 341.73299682489596,
+                                    "count": 140244,
+                                    "self": 13.843114931951277,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 327.8898818929447,
+                                            "count": 132969,
+                                            "self": 327.8898818929447
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 2.92505233513657,
+                                    "count": 140244,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 7178.2627003154485,
+                                            "count": 140244,
+                                            "is_parallel": true,
+                                            "self": 5052.504739631782,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.0026223999448120594,
+                                                    "count": 1,
+                                                    "is_parallel": true,
+                                                    "self": 0.000362900085747242,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.0022594998590648174,
+                                                            "count": 6,
+                                                            "is_parallel": true,
+                                                            "self": 0.0022594998590648174
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 2125.7553382837214,
+                                                    "count": 140244,
+                                                    "is_parallel": true,
+                                                    "self": 76.5799347847933,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 54.398743603844196,
+                                                            "count": 140244,
+                                                            "is_parallel": true,
+                                                            "self": 54.398743603844196
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 1755.982653813553,
+                                                            "count": 140244,
+                                                            "is_parallel": true,
+                                                            "self": 1755.982653813553
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 238.79400608153082,
+                                                            "count": 140244,
+                                                            "is_parallel": true,
+                                                            "self": 40.77332832303364,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 198.0206777584972,
+                                                                    "count": 841464,
+                                                                    "is_parallel": true,
+                                                                    "self": 198.0206777584972
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 4299.697669316665,
+                            "count": 140244,
+                            "self": 9.153438518056646,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 1240.5348985975143,
+                                    "count": 140244,
+                                    "self": 1240.098224397283,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 0.4366742002312094,
+                                            "count": 6,
+                                            "self": 0.4366742002312094
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 3050.0093322010944,
+                                    "count": 1147,
+                                    "self": 317.72903980710544,
+                                    "children": {
+                                        "TorchPOCAOptimizer.update": {
+                                            "total": 2732.280292393989,
+                                            "count": 34413,
+                                            "self": 2732.280292393989
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 6.00004568696022e-07,
+                    "count": 1,
+                    "self": 6.00004568696022e-07
+                },
+                "TrainerController._save_models": {
+                    "total": 0.10140260006301105,
+                    "count": 1,
+                    "self": 0.05917110003065318,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.04223150003235787,
+                            "count": 1,
+                            "self": 0.04223150003235787
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
